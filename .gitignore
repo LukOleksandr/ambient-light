@@ -1,0 +1,12 @@
+backend/.venv/
+backend/app/data/settings.json
+backend/scripts/experiment_results.csv
+backend/__pycache__/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+
+frontend/node_modules/
+frontend/dist/
+
+.DS_Store

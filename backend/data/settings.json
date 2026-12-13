@@ -1,0 +1,52 @@
+{
+  "led_layout": {
+    "total_leds": 56,
+    "top": 16,
+    "bottom": 16,
+    "left": 12,
+    "right": 12,
+    "start_position": "top-left",
+    "direction": "clockwise",
+    "index_offset": 0,
+    "sides_enabled": {
+      "top": true,
+      "bottom": true,
+      "left": true,
+      "right": true
+    }
+  },
+  "capture": {
+    "monitor_index": 1,
+    "target_fps": 20,
+    "zone_algorithm": "weighted_average",
+    "saturation": 1.0,
+    "brightness": 1.0,
+    "gamma": 1.0,
+    "black_bar_detection": false,
+    "edge_depth_fraction": 0.1
+  },
+  "smoothing": {
+    "enabled": true,
+    "type": "decay",
+    "time_ms": 300,
+    "update_frequency_hz": 25.0,
+    "decay": 1.0,
+    "dithering": true,
+    "interpolation_rate_hz": 25.0,
+    "output_delay": 0
+  },
+  "network": {
+    "esp32_ip": "192.168.0.50",
+    "ddp_port": 4048,
+    "wled_http_port": 80,
+    "connect_timeout_s": 2.0,
+    "send_timeout_s": 0.5
+  },
+  "power": {
+    "supply_voltage": 5.0,
+    "supply_max_amps": 2.0,
+    "wled_current_limit_ma": 850,
+    "max_amps_per_led": 0.06
+  },
+  "mode": "simulation"
+}
